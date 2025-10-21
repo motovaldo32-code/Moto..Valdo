@@ -1,0 +1,17 @@
+Estrutura de Pastas e Arquivos para PWA Moto Valdo Esta é a estrutura de diretórios ideal para separar seus arquivos e hospedar o PWA no GitHub Pages, garantindo que o Service Worker e os ícones sejam corretamente acessados.Estrutura de Diretórios Sugerida/motovaldo-pwa
+├── index.html          (Página principal e inicialização)
+├── css/
+│   └── style.css       (Estilos customizados, complementando o Tailwind CSS)
+├── js/
+│   ├── script.js       (Lógica principal da aplicação: Firebase, Formulários, Leaflet)
+│   └── sw.js           (Service Worker para Cache e Offline)
+├── assets/
+│   └── icons/
+│       ├── icon-72x72.png.png
+│       ├── icon-96x96.png.png
+│       ├── icon-128x128.png.png
+│       ├── icon-144x144.png.png
+│       ├── Icon.192.png
+│       └── Icon. 512.jpg
+└── manifest.json       (Configurações do PWA)
+Arquitetura de Backend (Sugestão para Tempo Real)Embora o PWA use o Firebase Firestore para o cadastro de perfis, um sistema de mototáxi em tempo real (geolocalização e matchmaking) é melhor gerenciado com uma arquitetura de Backend dedicada.Frontend (PWA): HTML, Tailwind CSS, JavaScript, Leaflet (Mapa) e Firebase Firestore (Gerenciamento de Perfis de Condutor/Passageiro).Backend (Futuro): Node.js + MongoDB (ou PostgreSQL/PostGIS) com WebSockets (Socket.io).Função: Gerenciar a localização em tempo real dos Condutores e a lógica complexa de encontrar o Condutor mais próximo do Passageiro, que o Firestore não faz nativamente em larga escala.
